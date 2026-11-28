@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carlosj1999.github.io/stencilfit-site/sitemap.xml

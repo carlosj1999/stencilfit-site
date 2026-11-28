@@ -3,280 +3,509 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StencilFit | Exact-size tattoo stencils for iPhone and iPad</title>
     <meta
       name="description"
-      content="Size tattoo stencils in inches or centimeters, compare several sizes on one sheet, and export a print-ready PDF on iPhone and iPad."
+      content="Turn a photo into a tattoo stencil, compare sizes and print at actual size on iPhone and iPad."
     />
+    <meta name="apple-itunes-app" content="app-id=6786130344" />
     <link
       rel="canonical"
       href="https://carlosj1999.github.io/stencilfit-site/"
     />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://carlosj1999.github.io/stencilfit-site/"
+    />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://carlosj1999.github.io/stencilfit-site/es/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://carlosj1999.github.io/stencilfit-site/"
+    />
+    <meta property="og:type" content="website" />
     <meta
       property="og:title"
       content="StencilFit | Exact-size tattoo stencils for iPhone and iPad"
     />
     <meta
       property="og:description"
-      content="Prepare a clean, real-size stencil PDF on iPhone or iPad."
+      content="Turn a photo into a tattoo stencil, compare sizes and print at actual size on iPhone and iPad."
     />
     <meta
       property="og:url"
       content="https://carlosj1999.github.io/stencilfit-site/"
     />
-    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta
       property="og:image"
-      content="https://carlosj1999.github.io/stencilfit-site/assets/demo-dagger-rose.png"
+      content="https://carlosj1999.github.io/stencilfit-site/assets/en/social.jpg"
     />
-    <meta property="og:image:alt" content="Dagger-and-rose tattoo stencil from StencilFit" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#f6f1ea" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="StencilFit screenshots for converting photos and printing at actual size"
+    />
     <link rel="icon" href="assets/app-icon.png" type="image/png" />
-    <title>StencilFit | Exact-size tattoo stencils for iPhone and iPad</title>
     <link rel="stylesheet" href="assets/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MobileApplication",
+            "name": "StencilFit: Tattoo Stencils",
+            "operatingSystem": "iOS",
+            "applicationCategory": "DesignApplication",
+            "downloadUrl": "https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&ct=website-product-page&mt=8",
+            "installUrl": "https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&ct=website-product-page&mt=8",
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "USD"
+            },
+            "publisher": {
+              "@id": "https://carlosj1999.github.io/stencilfit-site/#publisher"
+            },
+            "inLanguage": "en",
+            "screenshot": "https://carlosj1999.github.io/stencilfit-site/assets/en/photo-to-stencil.webp"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://carlosj1999.github.io/stencilfit-site/#publisher",
+            "name": "CJIC SERVICE, LLC"
+          },
+          {
+            "@type": "WebSite",
+            "name": "StencilFit",
+            "url": "https://carlosj1999.github.io/stencilfit-site/",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is StencilFit free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The free download includes three saved sheets, the core exact-size print workflow, and five Photo → Stencil shares. Sharing the same photo again is free."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does Pro include?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "StencilFit Pro includes unlimited saved sheets. Plans cost $19.99 per year or $2.99 per month in the US. Eligible new annual subscribers get a 7-day free trial."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does it work on iPad?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. StencilFit works on iPhone and iPad."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does my artwork get uploaded?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. StencilFit processes artwork on your device. It has no account, ads or tracking."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will it print the exact size?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Print the PDF at Actual Size or 100%. Use the free printer test and run calibration if the ruler measurement is off."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I print a big tattoo on several pages?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Set the finished width or height and print numbered pages with overlap and alignment marks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does it work with thermal stencil printers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Share the PDF to your thermal printer’s app or print via AirPrint if supported. Check that its scale is set to 100%."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I cancel?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Manage or cancel your subscription in your Apple Account settings."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="wrap nav" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="StencilFit home"
-          ><img src="assets/app-icon.png" alt="" />StencilFit</a
+        <a class="brand" href="./"
+          ><img
+            src="assets/app-icon.png"
+            alt=""
+            width="34"
+            height="34"
+          />StencilFit</a
         >
         <div class="nav-links">
-          <a href="#how-it-works">How it works</a
-          ><a href="print-tattoo-stencil-actual-size.html">Printer guide</a
-          ><a
-            class="button"
-            href="https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&amp;ct=website-product-page&amp;mt=8"
-            >Get StencilFit</a
+          <a href="./#guides">Guides</a
+          ><a href="tattoo-stencil-printer-test.html">Printer test</a>
+          <a class="language-link" hreflang="es" lang="es" href="es/"
+            >Español</a
           >
         </div>
       </nav>
     </header>
     <main id="main">
-      <section class="hero" id="top">
+      <section class="hero" data-hero>
         <div class="wrap hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">Tattoo stencil print studio</p>
             <h1>Print stencils at the size you measured.</h1>
             <p>
-              Set the physical size of your tattoo artwork, compare several sizes
-              on one sheet, and export a PDF from your iPhone or iPad.
+              Set the exact size, compare options on one sheet, and make a
+              print-ready PDF on iPhone and iPad.
             </p>
             <div class="hero-actions">
               <a
-                class="button"
+                class="app-badge"
                 href="https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&amp;ct=website-product-page&amp;mt=8"
-                >Download on the App Store</a
-              ><a class="button secondary" href="print-tattoo-stencil-actual-size.html"
+                ><img
+                  src="assets/app-store-en.svg"
+                  width="120"
+                  height="40"
+                  alt="Download on the App Store"
+              /></a>
+              <a
+                class="button secondary"
+                href="tattoo-stencil-printer-test.html"
                 >Free print scale test</a
               >
             </div>
-            <p class="microcopy">Free to start. No account required.</p>
+            <p class="microcopy">
+              Free to start. Pro is $19.99/year. No credits, ever.
+              <span>US price.</span>
+            </p>
           </div>
-          <div
-            class="hero-visual"
-            aria-label="StencilFit welcome screen with a sample tattoo stencil"
-          >
-            <div class="halo" aria-hidden="true"></div>
-            <div class="phone">
+          <div class="hero-visual">
+            <picture
+              ><source type="image/webp" srcset="assets/en/exact-size.webp" />
               <img
-                src="assets/exact-size.png"
-                alt="StencilFit welcome screen with a dagger-and-rose sample labeled 3.5 inches"
-              />
-            </div>
+                class="hero-shot"
+                src="assets/en/exact-size.png"
+                width="660"
+                height="1434"
+                alt="StencilFit print preview of a five-inch swallow stencil"
+                fetchpriority="high"
+            /></picture>
           </div>
         </div>
       </section>
-      <section class="capabilities" id="how-it-works">
+      <section id="photo" class="photo-section">
+        <div class="wrap feature-grid">
+          <div>
+            <h2>Photo → Stencil in seconds.</h2>
+            <p>
+              Turn a reference photo, client sketch or flash scan into clean
+              line art right on your iPhone or iPad. Tune threshold, contrast
+              and background removal, then print it at the exact size.
+            </p>
+            <a class="button secondary" href="photo-to-tattoo-stencil.html"
+              >Photo to stencil guide</a
+            >
+          </div>
+          <picture
+            ><source
+              type="image/webp"
+              srcset="assets/en/photo-to-stencil.webp" />
+            <img
+              class="feature-shot"
+              src="assets/en/photo-to-stencil.png"
+              width="660"
+              height="1434"
+              alt="Before and after of a rose-and-dagger reference converted from color artwork into a line stencil"
+              loading="lazy"
+          /></picture>
+        </div>
+      </section>
+      <section class="capabilities">
         <div class="wrap">
           <div class="section-head">
-            <div>
-              <p class="eyebrow">Built around the print</p>
-              <h2>Compare stencil sizes on one sheet.</h2>
-            </div>
-            <p>
-              Print several sizes of the same design on one sheet and compare
-              them before making the transfer.
-            </p>
+            <h2>Set up the sheet for the piece.</h2>
           </div>
           <div class="capability-grid">
             <article class="capability">
-              <img
-                class="capability-image"
-                src="assets/exact-size.png"
-                alt="StencilFit sample preview with the dagger-and-rose stencil labeled 3.5 inches"
-              />
+              <picture
+                ><source type="image/webp" srcset="assets/en/exact-size.webp" />
+                <img
+                  class="capability-image"
+                  src="assets/en/exact-size.png"
+                  width="660"
+                  height="1434"
+                  alt="Exact-size print preview with a finished size of five by five inches"
+                  loading="lazy"
+              /></picture>
               <div class="capability-copy">
                 <h3>Set the real size</h3>
                 <p>
-                  Choose a paper size and set the stencil’s dimensions before
-                  you make the PDF.
+                  Enter inches or centimeters to create a PDF at true scale.
                 </p>
               </div>
             </article>
             <article class="capability">
-              <img
-                class="capability-image"
-                src="assets/compare-sizes.png"
-                alt="Simulator screen comparing five tattoo stencil size options on paper"
-              />
+              <picture
+                ><source
+                  type="image/webp"
+                  srcset="assets/en/compare-sizes.webp" />
+                <img
+                  class="capability-image"
+                  src="assets/en/compare-sizes.png"
+                  width="660"
+                  height="1434"
+                  alt="Several sizes of a stencil arranged on one sheet"
+                  loading="lazy"
+              /></picture>
               <div class="capability-copy">
-                <h3>Compare before you commit</h3>
+                <h3>Compare sizes on one sheet</h3>
                 <p>
-                  Lay out size options on one page, then choose the placement
-                  that reads right.
+                  Print several sizes of the same design on one page, or fill it
+                  with copies.
                 </p>
               </div>
             </article>
             <article class="capability">
-              <img
-                class="capability-image"
-                src="assets/multi-page.png"
-                alt="StencilFit layout preview dividing an 11.4-inch design into four pages"
-              />
+              <picture
+                ><source type="image/webp" srcset="assets/en/multi-page.webp" />
+                <img
+                  class="capability-image"
+                  src="assets/en/multi-page.png"
+                  width="660"
+                  height="1434"
+                  alt="Numbered pages show how a large tattoo stencil fits together"
+                  loading="lazy"
+              /></picture>
               <div class="capability-copy">
-                <span class="tag">Coming in the next update</span>
-                <h3>Plan a large piece across pages</h3>
+                <p class="eyebrow">BIG PIECES</p>
+                <h3>Print large tattoos across pages.</h3>
                 <p>
-                  Set a finished target size and use numbered pages with overlap
-                  and alignment marks.
+                  Enter the finished width or height, see how many pages you
+                  need, and print numbered pages with overlap and alignment
+                  marks.
                 </p>
               </div>
             </article>
           </div>
-          <p class="demo-caption">
-            Screenshots show the StencilFit interface in the iPhone simulator.
+        </div>
+      </section>
+      <section class="workflow">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>From artwork to print in three steps.</h2>
+          </div>
+          <ol class="steps">
+            <li>
+              <strong>Import your artwork</strong>
+              <p>Choose an existing stencil or convert a reference photo.</p>
+            </li>
+            <li>
+              <strong>Set the finished size</strong>
+              <p>Enter the width or height in inches or centimeters.</p>
+            </li>
+            <li>
+              <strong>Print at 100%</strong>
+              <p>Share the PDF or print with AirPrint at Actual Size.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="pricing" id="pricing">
+        <div class="wrap">
+          <h2>Pricing</h2>
+          <p>Free to start. Pro is $19.99/year. No credits, ever.</p>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <h3>Free</h3>
+              <p>
+                3 saved sheets, exact-size printing, size comparisons,
+                multi-page printing, printer calibration, and 5 Photo → Stencil
+                shares. Sharing the same photo again is free.
+              </p>
+            </article>
+            <article class="price-card">
+              <h3>StencilFit Pro</h3>
+              <p>
+                $19.99/year with a 7-day free trial for eligible new
+                subscribers, or $2.99/month.
+              </p>
+              <p>Unlimited saved sheets.</p>
+            </article>
+          </div>
+          <p class="small-print">
+            US prices. Your local price shows in the App Store. Cancel anytime
+            in your Apple Account settings.
           </p>
         </div>
       </section>
-      <section>
-        <div class="wrap process-grid">
-          <div>
-            <p class="eyebrow">A calmer print workflow</p>
-            <h2>From artwork to print-ready PDF.</h2>
-            <ol class="steps">
-              <li>
-                <strong>Import your reference</strong
-                ><span
-                  >Start with a photo or file you have permission to use.</span
-                >
-              </li>
-              <li>
-                <strong>Clean up and lay it out</strong
-                ><span
-                  >Use the app’s stencil controls, mirror if needed, and choose
-                  the right sheet.</span
-                >
-              </li>
-              <li>
-                <strong>Export and check the print dialog</strong
-                ><span
-                  >Use the calibration sheet and select Actual Size or 100%
-                  before printing.</span
-                >
-              </li>
-            </ol>
-          </div>
-          <div class="art-card">
-            <img
-              src="assets/demo-dagger-rose.png"
-              alt="Blackwork dagger-and-rose tattoo flash from the StencilFit simulator"
-            />
-            <div>StencilFit sample artwork</div>
-          </div>
-        </div>
-      </section>
-      <section class="print-guide" id="printer-guide">
+      <section class="print-guide">
         <div class="wrap guide-grid">
           <div class="guide-copy">
-            <p class="eyebrow">Printer guide</p>
-            <h2>Protect the scale before you print.</h2>
+            <h2>Check your printer’s scale.</h2>
             <p>
-              Print the free calibration sheet on the paper you plan to use and
-              check its reference lines with a ruler.
-              <a href="print-tattoo-stencil-actual-size.html">Read the exact-size printing guide</a>.
+              Print the free Letter or A4 test sheet, measure it with a ruler,
+              and calibrate if needed.
             </p>
-            <div class="calibration">
-              <h3>Free calibration sheets</h3>
-              <p>
-                Print at Actual Size or 100%. Do not use Fit to Page, Scale to
-                Fit, or similar automatic scaling.
-              </p>
-              <div class="calibration-links">
-                <a href="calibration-letter.pdf" download>Download US Letter PDF</a
-                ><a href="calibration-a4.pdf" download>Download A4 PDF</a>
-              </div>
-            </div>
+            <a class="button secondary" href="tattoo-stencil-printer-test.html"
+              >Open the free printer test</a
+            >
           </div>
-          <div class="faq" aria-label="Printing questions">
+          <div class="faq">
+            <h2>Frequently asked questions</h2>
             <details>
-              <summary>My printer appears in the iPhone print sheet</summary>
+              <summary>Is StencilFit free?</summary>
               <p>
-                Use AirPrint. Before you confirm, open the printer options and
-                select Actual Size or 100% if your printer provides that
-                control. Turn off any setting that scales the page to fit.
-                <a
-                  href="https://support.apple.com/en-us/109349"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Apple’s AirPrint guide</a
-                >
-                explains the iPhone print flow.
+                Yes. The free download includes three saved sheets, the core
+                exact-size print workflow, and five Photo → Stencil shares.
+                Sharing the same photo again is free.
               </p>
             </details>
             <details>
-              <summary>My printer does not appear in the print sheet</summary>
+              <summary>What does Pro include?</summary>
               <p>
-                Export the PDF from StencilFit, then share it to a printer
-                companion app that supports PDF imports, or move it to a
-                computer to print. Check that app or computer’s print dialog for
-                Actual Size or 100% and disable automatic fitting.
+                StencilFit Pro includes unlimited saved sheets. Plans cost
+                $19.99 per year or $2.99 per month in the US. Eligible new
+                annual subscribers get a 7-day free trial.
               </p>
             </details>
             <details>
-              <summary>How do I know the size is right?</summary>
+              <summary>Does it work on iPad?</summary>
+              <p>Yes. StencilFit works on iPhone and iPad.</p>
+            </details>
+            <details>
+              <summary>Does my artwork get uploaded?</summary>
               <p>
-                Print the matching calibration sheet at Actual Size or 100%,
-                then measure the reference line with a ruler. If it is off,
-                correct the printer’s scaling before printing your stencil.
+                No. StencilFit processes artwork on your device. It has no
+                account, ads or tracking.
               </p>
             </details>
             <details>
-              <summary>Can every printer produce exact output?</summary>
+              <summary>Will it print the exact size?</summary>
               <p>
-                Printer software, margins, paper handling, and automatic scaling
-                vary. StencilFit prepares the layout, while the calibration
-                check verifies your own printer and chosen print path.
+                Yes. Print the PDF at Actual Size or 100%. Use the
+                <a href="tattoo-stencil-printer-test.html">free printer test</a>
+                and run calibration if the ruler measurement is off.
+              </p>
+            </details>
+            <details>
+              <summary>Can I print a big tattoo on several pages?</summary>
+              <p>
+                Yes. Set the finished width or height and print numbered pages
+                with overlap and alignment marks.
+              </p>
+            </details>
+            <details>
+              <summary>Does it work with thermal stencil printers?</summary>
+              <p>
+                Share the PDF to your thermal printer’s app or print via
+                AirPrint if supported. Check that its scale is set to 100%.
+              </p>
+            </details>
+            <details>
+              <summary>How do I cancel?</summary>
+              <p>
+                Manage or cancel your subscription in your Apple Account
+                settings.
               </p>
             </details>
           </div>
-        </div>
-      </section>
-      <section class="cta">
-        <div class="wrap">
-          <p class="eyebrow">Your artwork stays yours</p>
-          <h2>Prepare the right sheet before it reaches the printer.</h2>
-          <p>
-            Your artwork stays on your device. No accounts, ads, or tracking.
-          </p>
-          <a
-            class="button"
-            href="https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&amp;ct=website-product-page&amp;mt=8"
-            >Get StencilFit</a
-          >
         </div>
       </section>
     </main>
+    <section id="guides" class="cta">
+      <div class="wrap">
+        <h2>Guides</h2>
+        <ul class="guides-list">
+          <li>
+            <a href="print-tattoo-stencil-actual-size.html"
+              >Print tattoo stencils at actual size</a
+            >
+          </li>
+          <li>
+            <a href="photo-to-tattoo-stencil.html">Photo to tattoo stencil</a>
+          </li>
+          <li>
+            <a href="roman-numeral-tattoo-stencil.html"
+              >Roman numeral date converter</a
+            >
+          </li>
+          <li>
+            <a href="tattoo-lettering-stencil.html"
+              >Tattoo lettering stencils</a
+            >
+          </li>
+          <li>
+            <a href="large-tattoo-stencil-multiple-pages.html"
+              >Print a large stencil across pages</a
+            >
+          </li>
+          <li><a href="tattoo-size-guide.html">Tattoo size guide</a></li>
+        </ul>
+        <a
+          class="app-badge"
+          href="https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&amp;ct=website-product-page&amp;mt=8"
+          ><img
+            src="assets/app-store-en.svg"
+            width="120"
+            height="40"
+            alt="Download on the App Store"
+        /></a>
+      </div>
+    </section>
     <footer>
       <div class="wrap footer-row">
-        <span>StencilFit for iPhone and iPad</span>
-        <nav aria-label="Footer navigation">
-          <a href="print-tattoo-stencil-actual-size.html">Printer guide</a>
-          <a href="mailto:cjibanez1999@gmail.com">Support</a
-          ><a href="privacy.html">Privacy policy</a>
+        <span>StencilFit · iPhone + iPad</span>
+        <nav aria-label="Footer">
+          <a href="privacy.html">Privacy</a>
+          <a
+            href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+            >Terms</a
+          >
+          <a href="tattoo-stencil-printer-test.html">Printer test</a>
+          <a href="./#guides">Guides</a>
+          <a hreflang="es" lang="es" href="es/">Español</a>
         </nav>
       </div>
     </footer>
+    <a
+      class="button sticky-download"
+      hidden
+      href="https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&amp;ct=website-product-page&amp;mt=8"
+      >Get StencilFit</a
+    >
+    <script src="assets/mobile-download.js" defer></script>
   </body>
 </html>
