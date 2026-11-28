@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="apple-itunes-app" content="app-id=6786130344" />
+    <title>
+      Convertidor de fechas a números romanos para tatuaje | StencilFit
+    </title>
+    <meta
+      name="description"
+      content="Convierte fechas a números romanos, conserva separadores y revisa estilos sencillos antes de imprimir."
+    />
+    <link
+      rel="canonical"
+      href="https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html"
+    />
+    <link rel="stylesheet" href="../assets/site.css" />
+    <link rel="stylesheet" href="../assets/guides.css" />
+    <link rel="icon" href="../assets/app-icon.png" />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:title"
+      content="Convertidor de fechas a números romanos para tatuajes"
+    />
+    <meta
+      property="og:description"
+      content="Convierte fechas a números romanos y compara tres estilos de letras antes de imprimir una plantilla de tatuaje."
+    />
+    <meta
+      property="og:url"
+      content="https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html"
+    />
+    <meta property="og:locale" content="es_MX" />
+    <meta
+      property="og:image"
+      content="https://carlosj1999.github.io/stencilfit-site/assets/es/social.jpg"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "StencilFit",
+                "item": "https://carlosj1999.github.io/stencilfit-site/es/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Convertidor de fechas a números romanos para tatuajes",
+                "item": "https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿El convertidor cambia el orden de la fecha?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Convierte los grupos de números de izquierda a derecha. Escribe la fecha en el orden que quieres tatuar, sobre todo si el día y el mes son menores o iguales a 12."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo escribir 00 como año?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Escribe el año completo, por ejemplo 2000, que se convierte en MM. Un grupo compuesto solo de ceros queda fuera del rango aceptado."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo usar espacios, barras o puntos medios?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Conserva tus espacios y signos originales o selecciona puntos o puntos medios para sustituirlos. Si usas un espacio junto a una barra, ambos se sustituyen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Puedo imprimir directamente desde el convertidor?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Prepara el diseño final a partir del borrador que elegiste. Impórtalo en StencilFit para ajustar el tamaño y exportar un PDF listo para imprimir."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="guide-page">
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <nav class="wrap nav">
+        <a class="brand" href="index.html"
+          ><img
+            src="../assets/app-icon.png"
+            alt=""
+            width="34"
+            height="34"
+          />StencilFit</a
+        >
+        <div class="nav-links">
+          <a href="tattoo-stencil-printer-test.html">Prueba</a
+          ><a href="../roman-numeral-tattoo-stencil.html">English</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="guide-hero">
+        <div class="wrap">
+          <p class="breadcrumb"><a href="./">Inicio</a> / Números romanos</p>
+          <p class="eyebrow">Convertidor gratuito</p>
+          <h1>Convertidor de fechas a números romanos.</h1>
+          <p>
+            Introduce una fecha o números del 1 al 3999. El convertidor conserva
+            los separadores y convierte cada número.
+          </p>
+        </div>
+      </section>
+      <section>
+        <div class="wrap guide-layout">
+          <article>
+            <div
+              class="roman-tool"
+              data-roman-tool
+              data-error="Introduce al menos un número del 1 al 3999."
+            >
+              <label for="date">Fecha o números</label
+              ><input
+                aria-describedby="roman-help"
+                id="date"
+                value="25.12.2019"
+              />
+              <p id="roman-help">
+                Usa dígitos del 1 al 3999. Se conservan puntos, barras y puntos
+                medios.
+              </p>
+              <label for="separator">Separador opcional</label
+              ><select id="separator">
+                <option value="">Mantener separadores</option>
+                <option value=".">Usar puntos</option>
+                <option value="·">Usar puntos medios</option></select
+              ><output class="result preview-serif" aria-live="polite"></output>
+            </div>
+            <h2>Vistas previas de letras</h2>
+            <div class="roman-previews" data-roman-previews>
+              <div>
+                <strong>Cursiva</strong>
+                <p class="preview-script" data-roman-preview>XXV.XII.MMXIX</p>
+              </div>
+              <div>
+                <strong>Serif</strong>
+                <p class="preview-serif" data-roman-preview>XXV.XII.MMXIX</p>
+              </div>
+              <div>
+                <strong>Bloque</strong>
+                <p class="preview-block" data-roman-preview>XXV.XII.MMXIX</p>
+              </div>
+            </div>
+            <h2>Elige el orden de la fecha antes de convertirla</h2>
+            <p>
+              Un tatuaje con números romanos puede marcar un cumpleaños, un
+              aniversario u otra fecha que quieras recordar. Empieza por
+              escribirla con palabras, como 25 de diciembre de 2019. Después
+              decide si el diseño debe mostrar día, mes y año o mes, día y año.
+              El convertidor conserva el orden que escribes. Por ejemplo,
+              25.12.2019 da XXV.XII.MMXIX y 12.25.2019 da XII.XXV.MMXIX.
+            </p>
+            <p>
+              En una fecha como 04/09/1999, cualquiera de los dos primeros
+              grupos podría representar el mes. Confirma la fecha en voz alta
+              con la persona que se va a tatuar y apunta el orden elegido en la
+              prueba. El cero inicial se omite al convertir la cifra. Por eso,
+              04/09/1999 da IV/IX/MCMXCIX. Escribe el año completo cuando
+              quieras conservar ese detalle. Convertir 99 y convertir 1999
+              produce resultados diferentes.
+            </p>
+            <h2>Ajusta el espaciado y elige el estilo</h2>
+            <p>
+              Compara los separadores al tamaño final. Las barras suelen
+              distinguirse bien en una fecha larga. Los puntos y los puntos
+              medios ocupan menos espacio. Escribe un solo signo entre cada
+              grupo si quieres ver un separador uniforme en la vista previa. La
+              herramienta también convierte números individuales, como 7 en VII
+              o 1999 en MCMXCIX. Guarda la fecha original junto al diseño para
+              revisar cada grupo cuando la plantilla esté lista.
+            </p>
+            <p>
+              Las muestras muestran la misma conversión en cursiva, con serifas
+              y en bloque. Fíjate en el espacio entre las letras I repetidas, la
+              separación alrededor de los signos y si la V y la X conservan
+              formas distintas. Las letras de bloque pueden funcionar en una
+              sola línea corta. Una composición con serifas y más espacio puede
+              acomodar grupos largos. En la cursiva, revisa los trazos que se
+              acercan a los caracteres vecinos. Consulta la
+              <a href="tattoo-lettering-stencil.html"
+                >guía de letras para tatuajes</a
+              >
+              para comparar más estilos.
+            </p>
+            <h2>Prepara la plantilla en StencilFit</h2>
+            <p>
+              Crea el diseño final de la fecha en tu herramienta de lettering e
+              impórtalo como imagen en StencilFit. Recorta el espacio vacío si
+              la imagen trae márgenes grandes. Indica el ancho que debe tener el
+              diseño final en pulgadas o centímetros. Si estás considerando dos
+              zonas del cuerpo, imprime distintos tamaños en una sola hoja y
+              recorta las pruebas para revisar cómo quedan las letras en cada
+              zona.
+            </p>
+            <p>
+              Antes de imprimir la versión final, usa la
+              <a href="tattoo-stencil-printer-test.html"
+                >prueba de impresión gratis</a
+              >. Exporta un PDF a escala real e imprímelo con la opción Tamaño
+              real o al 100 %. Mide el punto más ancho con una regla y lee cada
+              grupo para compararlo con la fecha acordada. Revisa la orientación
+              de la transferencia, sobre todo si tu proceso de impresión refleja
+              el diseño.
+            </p>
+            <a
+              class="app-badge"
+              href="https://apps.apple.com/app/apple-store/id6786130344?pt=129078736&amp;ct=web-roman-numerals-es&amp;mt=8"
+              ><img
+                src="../assets/app-store-es.svg"
+                width="120"
+                height="40"
+                alt="Descárgalo en el App Store"
+            /></a>
+            <h2>Preguntas frecuentes</h2>
+            <div class="faq">
+              <details>
+                <summary>¿El convertidor cambia el orden de la fecha?</summary>
+                <p>
+                  No. Convierte los grupos de números de izquierda a derecha.
+                  Escribe la fecha en el orden que quieres tatuar, sobre todo si
+                  el día y el mes son menores o iguales a 12.
+                </p>
+              </details>
+              <details>
+                <summary>¿Puedo escribir 00 como año?</summary>
+                <p>
+                  Escribe el año completo, por ejemplo 2000, que se convierte en
+                  MM. Un grupo compuesto solo de ceros queda fuera del rango
+                  aceptado.
+                </p>
+              </details>
+              <details>
+                <summary>¿Puedo usar espacios, barras o puntos medios?</summary>
+                <p>
+                  Sí. Conserva tus espacios y signos originales o selecciona
+                  puntos o puntos medios para sustituirlos. Si usas un espacio
+                  junto a una barra, ambos se sustituyen.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  ¿Puedo imprimir directamente desde el convertidor?
+                </summary>
+                <p>
+                  Prepara el diseño final a partir del borrador que elegiste.
+                  Impórtalo en StencilFit para ajustar el tamaño y exportar un
+                  PDF listo para imprimir.
+                </p>
+              </details>
+            </div>
+            <p class="last-updated">
+              Última actualización el 28 de noviembre de 2026. Los pasos de
+              impresión funcionan con StencilFit 2.1.
+            </p>
+          </article>
+          <aside>
+            <picture
+              ><source
+                type="image/webp"
+                srcset="../assets/es/exact-size.webp" />
+              <img
+                class="guide-shot"
+                width="660"
+                height="1434"
+                loading="lazy"
+                src="../assets/es/exact-size.png"
+                alt="Controles de tamaño real de StencilFit para preparar un diseño para impresión"
+            /></picture>
+            <nav class="guide-nav">
+              <a href="tattoo-lettering-stencil.html">Guía de lettering</a
+              ><a href="tattoo-stencil-printer-test.html"
+                >Prueba de impresión</a
+              >
+            </nav>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-row">
+        <span>StencilFit</span>
+        <nav aria-label="Pie de página">
+          <a href="privacy.html">Privacidad</a
+          ><a
+            href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+            >Términos</a
+          ><a href="tattoo-stencil-printer-test.html">Prueba de impresión</a
+          ><a href="./#guides">Guías</a
+          ><a
+            href="../roman-numeral-tattoo-stencil.html"
+            lang="en"
+            hreflang="en"
+            >English</a
+          >
+        </nav>
+      </div>
+    </footer>
+    <script src="../assets/roman-date.js"></script>
+  </body>
+</html>

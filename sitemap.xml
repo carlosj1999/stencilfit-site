@@ -1,5 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://carlosj1999.github.io/stencilfit-site/</loc></url>
-  <url><loc>https://carlosj1999.github.io/stencilfit-site/print-tattoo-stencil-actual-size.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/print-tattoo-stencil-actual-size.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/print-tattoo-stencil-actual-size.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/print-tattoo-stencil-actual-size.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/print-tattoo-stencil-actual-size.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/print-tattoo-stencil-actual-size.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/print-tattoo-stencil-actual-size.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/print-tattoo-stencil-actual-size.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/print-tattoo-stencil-actual-size.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/tattoo-stencil-printer-test.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/tattoo-stencil-printer-test.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/tattoo-stencil-printer-test.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/tattoo-stencil-printer-test.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/tattoo-stencil-printer-test.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/tattoo-stencil-printer-test.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/tattoo-stencil-printer-test.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/tattoo-stencil-printer-test.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/photo-to-tattoo-stencil.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/photo-to-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/photo-to-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/photo-to-tattoo-stencil.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/photo-to-tattoo-stencil.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/photo-to-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/photo-to-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/photo-to-tattoo-stencil.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/roman-numeral-tattoo-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/roman-numeral-tattoo-stencil.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/tattoo-lettering-stencil.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/tattoo-lettering-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/tattoo-lettering-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/tattoo-lettering-stencil.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/tattoo-lettering-stencil.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/tattoo-lettering-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/tattoo-lettering-stencil.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/tattoo-lettering-stencil.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/large-tattoo-stencil-multiple-pages.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/large-tattoo-stencil-multiple-pages.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/large-tattoo-stencil-multiple-pages.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/large-tattoo-stencil-multiple-pages.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/large-tattoo-stencil-multiple-pages.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/large-tattoo-stencil-multiple-pages.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/large-tattoo-stencil-multiple-pages.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/large-tattoo-stencil-multiple-pages.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/tattoo-size-guide.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/tattoo-size-guide.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/tattoo-size-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/tattoo-size-guide.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/tattoo-size-guide.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/tattoo-size-guide.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/tattoo-size-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/tattoo-size-guide.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/privacy.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/privacy.html" />
+  </url>
+  <url>
+    <loc>https://carlosj1999.github.io/stencilfit-site/es/privacy.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosj1999.github.io/stencilfit-site/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosj1999.github.io/stencilfit-site/es/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://carlosj1999.github.io/stencilfit-site/privacy.html" />
+  </url>
 </urlset>
