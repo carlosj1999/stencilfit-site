@@ -4,8 +4,7 @@
   --paper: #f6f1ea;
   --surface: #fffdfa;
   --line: #ded7ce;
-  --orange: #ea681d;
-  --orange-dark: #b9460d;
+  --orange-dark: #a83f0b;
   --blue: #1e4f75;
   --radius: 24px;
   --shadow: 0 24px 60px rgba(61, 46, 33, 0.13);
@@ -35,8 +34,10 @@ a {
   color: inherit;
 }
 a:focus-visible,
+input:focus-visible,
+select:focus-visible,
 summary:focus-visible {
-  outline: 3px solid var(--orange);
+  outline: 3px solid var(--blue);
   outline-offset: 4px;
   border-radius: 5px;
 }
@@ -305,7 +306,7 @@ section {
   position: absolute;
   left: 0;
   top: -4px;
-  color: var(--orange);
+  color: var(--orange-dark);
   font-size: 1.1rem;
   font-weight: 900;
 }
@@ -361,6 +362,9 @@ section {
 .print-guide {
   background: var(--ink);
   color: #fff;
+}
+.print-guide :focus-visible {
+  outline-color: #ffad75;
 }
 .print-guide .button.secondary {
   border-color: #d9d3cc;
